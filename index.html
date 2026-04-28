@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kings Barber</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <div class="logo">✂ KINGS <span>BARBER</span></div>
+      <ul class="nav-links">
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+      <a href="#contato" class="btn">Agendar</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="hero-tag">✂ Desde 2010 em São Paulo</p>
+        <h1>Seu estilo,<br><span>nossa arte.</span></h1>
+        <p class="hero-desc">Na Kings Barber, cada corte é feito com precisão e cuidado. Venha viver a experiência de uma barbearia premium.</p>
+        <div class="hero-btns">
+          <a href="#contato" class="btn">Agendar horário</a>
+          <a href="#servicos" class="btn btn-outline">Ver serviços</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <strong>5.000+</strong>
+            <span>Clientes atendidos</span>
+          </div>
+          <div class="stat">
+            <strong>4.9 ⭐</strong>
+            <span>Avaliação média</span>
+          </div>
+          <div class="stat">
+            <strong>14 anos</strong>
+            <span>De experiência</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-img">
+        <p>📷 Adicione uma foto aqui</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="servicos" id="servicos">
+    <div class="container">
+      <h2 class="section-title">Nossos <span>Serviços</span></h2>
+      <p class="section-sub">Qualidade e precisão em cada detalhe</p>
+      <div class="cards">
+        <div class="card">
+          <div class="card-icon">✂</div>
+          <h3>Corte Tradicional</h3>
+          <p>Corte clássico com navalha e acabamento impecável.</p>
+          <strong>R$ 45</strong>
+        </div>
+        <div class="card">
+          <div class="card-icon">👑</div>
+          <h3>Corte + Barba</h3>
+          <p>Combo completo: corte estiloso e barba modelada.</p>
+          <strong>R$ 75</strong>
+        </div>
+        <div class="card">
+          <div class="card-icon">💧</div>
+          <h3>Barba Completa</h3>
+          <p>Aparar, modelar e hidratar com produtos premium.</p>
+          <strong>R$ 40</strong>
+        </div>
+        <div class="card">
+          <div class="card-icon">✨</div>
+          <h3>Tratamento Capilar</h3>
+          <p>Hidratação profunda e reconstrução dos fios.</p>
+          <strong>R$ 60</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="depoimentos" id="depoimentos">
+    <div class="container">
+      <h2 class="section-title">O que nossos <span>clientes</span> dizem</h2>
+      <p class="section-sub">Mais de 500 avaliações 5 estrelas</p>
+      <div class="cards">
+        <div class="card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"Melhor barbearia que já fui. O pessoal é muito atencioso e o corte ficou perfeito."</p>
+          <strong>Rafael Costa</strong>
+        </div>
+        <div class="card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"Ambiente incrível, música boa e serviço de altíssima qualidade. Virei cliente fixo!"</p>
+          <strong>Lucas Mendes</strong>
+        </div>
+        <div class="card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"Fui indicado por um amigo e não me arrependi. Barba e corte impecáveis."</p>
+          <strong>Bruno Alves</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="contato" id="contato">
+    <div class="container contato-inner">
+      <div class="contato-info">
+        <h2 class="section-title">Agende seu <span>horário</span></h2>
+        <p class="section-sub" style="text-align:left">Entre em contato conosco</p>
+        <div class="info-item">📍 <span>Rua das Flores, 123 — Vila Madalena, SP</span></div>
+        <div class="info-item">📱 <span>(11) 99999-0000</span></div>
+        <div class="info-item">🕐 <span>Seg–Sáb: 9h às 20h</span></div>
+      </div>
+      <form class="form" id="form">
+        <input type="text" placeholder="Seu nome" required />
+        <input type="tel" placeholder="Telefone / WhatsApp" required />
+        <select required>
+          <option value="">Selecione o serviço</option>
+          <option>Corte Tradicional</option>
+          <option>Corte + Barba</option>
+          <option>Barba Completa</option>
+          <option>Tratamento Capilar</option>
+        </select>
+        <textarea placeholder="Mensagem (opcional)" rows="4"></textarea>
+        <button type="submit" class="btn" style="width:100%">Enviar agendamento</button>
+        <p class="sucesso" id="sucesso">✅ Mensagem enviada com sucesso!</p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Kings Barber. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
